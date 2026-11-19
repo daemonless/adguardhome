@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-14T22:00:49Z",
+  "generated": "2026-11-19T22:57:26Z",
   "image": "adguardhome",
   "tags": {
     "latest": {
-      "app_version": "v0.107.80",
+      "app_version": "v1.0.0",
       "arch": "amd64",
-      "generated": "2026-11-14T21:59:16Z",
+      "generated": "2026-11-19T22:56:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -285,17 +285,17 @@
           {
             "name": "github.com/AdguardTeam/dnscrypt",
             "purl": "",
-            "version": "v0.0.2"
+            "version": "v0.0.3"
           },
           {
             "name": "github.com/AdguardTeam/dnsproxy",
             "purl": "",
-            "version": "v0.83.2"
+            "version": "v0.86.0"
           },
           {
             "name": "github.com/AdguardTeam/golibs",
             "purl": "",
-            "version": "v0.35.15"
+            "version": "v0.35.18"
           },
           {
             "name": "github.com/AdguardTeam/urlfilter",
@@ -360,12 +360,12 @@
           {
             "name": "github.com/gopacket/gopacket",
             "purl": "",
-            "version": "v1.7.0"
+            "version": "v1.7.7"
           },
           {
             "name": "github.com/insomniacslk/dhcp",
             "purl": "",
-            "version": "v0.0.0-20260603135910-a415979eb11e"
+            "version": "v0.0.0-20261014062924-c6bb46ad3f3a"
           },
           {
             "name": "github.com/kardianos/service",
@@ -385,7 +385,7 @@
           {
             "name": "github.com/miekg/dns",
             "purl": "",
-            "version": "v1.1.72"
+            "version": "v1.1.73"
           },
           {
             "name": "github.com/patrickmn/go-cache",
@@ -395,7 +395,7 @@
           {
             "name": "github.com/pierrec/lz4/v4",
             "purl": "",
-            "version": "v4.1.27"
+            "version": "v4.1.33"
           },
           {
             "name": "github.com/quic-go/qpack",
@@ -405,7 +405,7 @@
           {
             "name": "github.com/quic-go/quic-go",
             "purl": "",
-            "version": "v0.60.0"
+            "version": "v0.65.0"
           },
           {
             "name": "github.com/robfig/cron/v3",
@@ -435,7 +435,7 @@
           {
             "name": "go.yaml.in/yaml/v4",
             "purl": "",
-            "version": "v4.0.0-rc.6"
+            "version": "v4.0.0"
           },
           {
             "name": "golang.org/x/crypto",
@@ -445,7 +445,7 @@
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20260709172345-9ea1abe57597"
+            "version": "v0.0.0-20261109185158-a52e3aef5920"
           },
           {
             "name": "golang.org/x/net",
@@ -455,17 +455,17 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "gonum.org/v1/gonum",
@@ -485,7 +485,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.3"
+            "version": "v1.27.4"
           }
         ],
         "java": [],
