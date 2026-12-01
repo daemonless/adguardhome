@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:30:14Z",
+  "generated": "2026-12-01T09:06:02Z",
   "image": "adguardhome",
   "tags": {
     "latest": {
@@ -1048,9 +1048,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "0.107.79_3",
+      "app_version": "0.107.79_4",
       "arch": "amd64",
-      "generated": "2026-11-29T21:29:33Z",
+      "generated": "2026-12-01T09:05:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1297,7 +1297,7 @@
               "GPLv3"
             ],
             "name": "adguardhome",
-            "version": "0.107.79_3"
+            "version": "0.107.79_4"
           },
           {
             "licenses": [
@@ -1332,14 +1332,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.1"
+            "version": "0.1.3"
           }
         ],
         "go": [
