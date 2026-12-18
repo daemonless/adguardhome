@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:16:42Z",
+  "generated": "2026-12-18T15:31:00Z",
   "image": "adguardhome",
   "tags": {
     "latest": {
@@ -1062,9 +1062,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "0.107.79_4",
+      "app_version": "1.0.2",
       "arch": "amd64",
-      "generated": "2026-12-01T09:05:23Z",
+      "generated": "2026-12-18T15:30:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1129,7 +1129,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1248,7 +1248,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1269,7 +1269,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1311,14 +1311,14 @@
               "GPLv3"
             ],
             "name": "adguardhome",
-            "version": "0.107.79_4"
+            "version": "1.0.2"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1332,14 +1332,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1365,17 +1365,17 @@
           {
             "name": "github.com/AdguardTeam/dnscrypt",
             "purl": "",
-            "version": "v0.0.2"
+            "version": "v0.0.3"
           },
           {
             "name": "github.com/AdguardTeam/dnsproxy",
             "purl": "",
-            "version": "v0.83.2"
+            "version": "v0.87.0"
           },
           {
             "name": "github.com/AdguardTeam/golibs",
             "purl": "",
-            "version": "v0.35.15"
+            "version": "v0.35.22"
           },
           {
             "name": "github.com/AdguardTeam/urlfilter",
@@ -1406,11 +1406,6 @@
             "name": "github.com/c2h5oh/datasize",
             "purl": "",
             "version": "v0.0.0-20231215233829-aa82cc1e6500"
-          },
-          {
-            "name": "github.com/davecgh/go-spew",
-            "purl": "",
-            "version": "v1.1.2-0.20180830191138-d8f796af33cc"
           },
           {
             "name": "github.com/fsnotify/fsnotify",
@@ -1445,12 +1440,12 @@
           {
             "name": "github.com/gopacket/gopacket",
             "purl": "",
-            "version": "v1.7.0"
+            "version": "v1.8.0"
           },
           {
             "name": "github.com/insomniacslk/dhcp",
             "purl": "",
-            "version": "v0.0.0-20260603135910-a415979eb11e"
+            "version": "v0.0.0-20261014062924-c6bb46ad3f3a"
           },
           {
             "name": "github.com/kardianos/service",
@@ -1470,7 +1465,7 @@
           {
             "name": "github.com/miekg/dns",
             "purl": "",
-            "version": "v1.1.72"
+            "version": "v1.1.73"
           },
           {
             "name": "github.com/patrickmn/go-cache",
@@ -1480,12 +1475,7 @@
           {
             "name": "github.com/pierrec/lz4/v4",
             "purl": "",
-            "version": "v4.1.27"
-          },
-          {
-            "name": "github.com/pmezard/go-difflib",
-            "purl": "",
-            "version": "v1.0.1-0.20181226105442-5d4384ee4fb2"
+            "version": "v4.1.33"
           },
           {
             "name": "github.com/quic-go/qpack",
@@ -1495,7 +1485,7 @@
           {
             "name": "github.com/quic-go/quic-go",
             "purl": "",
-            "version": "v0.60.0"
+            "version": "v0.65.0"
           },
           {
             "name": "github.com/robfig/cron/v3",
@@ -1505,7 +1495,7 @@
           {
             "name": "github.com/stretchr/testify",
             "purl": "",
-            "version": "v1.11.1"
+            "version": "v1.12.1"
           },
           {
             "name": "github.com/u-root/uio",
@@ -1518,39 +1508,44 @@
             "version": "v1.5.0"
           },
           {
+            "name": "go.yaml.in/yaml/v3",
+            "purl": "",
+            "version": "v3.0.6"
+          },
+          {
             "name": "go.yaml.in/yaml/v4",
             "purl": "",
-            "version": "v4.0.0-rc.6"
+            "version": "v4.0.0"
           },
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.54.0"
+            "version": "v0.59.0"
           },
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20260709172345-9ea1abe57597"
+            "version": "v0.0.0-20261119141654-b15d094f3610"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.57.0"
+            "version": "v0.63.0"
           },
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.22.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.47.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.40.0"
+            "version": "v0.44.0"
           },
           {
             "name": "gonum.org/v1/gonum",
@@ -1563,11 +1558,6 @@
             "version": "v2.2.1"
           },
           {
-            "name": "gopkg.in/yaml.v3",
-            "purl": "",
-            "version": "v3.0.1"
-          },
-          {
             "name": "howett.net/plist",
             "purl": "",
             "version": "v1.0.1"
@@ -1575,7 +1565,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -1589,14 +1579,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 41,
-        "go": 44,
+        "go": 42,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 85
+        "total": 83
       }
     }
   }
