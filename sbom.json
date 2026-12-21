@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T15:31:00Z",
+  "generated": "2026-12-21T18:40:45Z",
   "image": "adguardhome",
   "tags": {
     "latest": {
-      "app_version": "v1.0.2",
+      "app_version": "v1.0.3",
       "arch": "amd64",
-      "generated": "2026-12-08T10:40:07Z",
+      "generated": "2026-12-21T18:40:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -304,7 +304,7 @@
           {
             "name": "github.com/AdguardTeam/dnsproxy",
             "purl": "",
-            "version": "v0.87.0"
+            "version": "v0.87.1"
           },
           {
             "name": "github.com/AdguardTeam/golibs",
@@ -374,7 +374,7 @@
           {
             "name": "github.com/gopacket/gopacket",
             "purl": "",
-            "version": "v1.8.0"
+            "version": "v1.8.1"
           },
           {
             "name": "github.com/insomniacslk/dhcp",
@@ -399,7 +399,7 @@
           {
             "name": "github.com/miekg/dns",
             "purl": "",
-            "version": "v1.1.73"
+            "version": "v1.1.74"
           },
           {
             "name": "github.com/patrickmn/go-cache",
@@ -409,7 +409,7 @@
           {
             "name": "github.com/pierrec/lz4/v4",
             "purl": "",
-            "version": "v4.1.33"
+            "version": "v4.1.35"
           },
           {
             "name": "github.com/quic-go/qpack",
@@ -419,7 +419,7 @@
           {
             "name": "github.com/quic-go/quic-go",
             "purl": "",
-            "version": "v0.65.0"
+            "version": "v0.66.0"
           },
           {
             "name": "github.com/robfig/cron/v3",
@@ -434,12 +434,12 @@
           {
             "name": "github.com/u-root/uio",
             "purl": "",
-            "version": "v0.0.0-20240224005618-d2acac8f3701"
+            "version": "v0.0.0-20261214083158-eb4078272663"
           },
           {
             "name": "go.etcd.io/bbolt",
             "purl": "",
-            "version": "v1.5.0"
+            "version": "v1.5.1"
           },
           {
             "name": "go.yaml.in/yaml/v3",
@@ -454,17 +454,17 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.61.0"
           },
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20261119141654-b15d094f3610"
+            "version": "v0.0.0-20261214193729-c46b427933ef"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/sync",
@@ -474,12 +474,12 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.50.0"
+            "version": "v0.51.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.45.0"
           },
           {
             "name": "gonum.org/v1/gonum",
@@ -499,7 +499,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
